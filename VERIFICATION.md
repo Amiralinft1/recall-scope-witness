@@ -38,6 +38,3 @@ The tests used the [FDA-hosted notice for Vitruvias Therapeutics' recall of Thyr
 
 `NOT_EXPLICITLY_LISTED` means only that the query was classified as outside the explicit, closed scope of this particular notice. It does **not** establish that a product is safe, that no other recall applies, or that the source page is exhaustive. The classifications depend on retrieving and interpreting the supplied webpage; two successful example calls do not demonstrate broad accuracy or reliability.
 
-## Explorer timestamp note
-
-The Explorer pages currently show `Dec 19, 2026` for these transactions, later than the date this record was prepared (`2026-10-29`). This record therefore does not rely on those displayed timestamps; they should be independently clarified before using them as chronological evidence.
