@@ -57,7 +57,7 @@ The [FDA-hosted page](https://www.fda.gov/safety/recalls-market-withdrawals-safe
 - Lot `504950` → `MATCHES_RECALL`: [Explorer receipt](https://explorer-studio.genlayer.com/tx/0x90159e72f97e0f902c84a89cbe921043f9d79468fe8a1c95257a3993cc703a55)
 - Lot `999999` → `NOT_EXPLICITLY_LISTED`: [Explorer receipt](https://explorer-studio.genlayer.com/tx/0x811701df2d856d8c9932fc31e9b7150c9d750e3ebe43a1788c17a0efc69e6313)
 
-Both receipts show `FINALIZED`, consensus `Accepted`, and execution `SUCCESS`. See [`VERIFICATION.md`](VERIFICATION.md) for the extracted evidence, transaction details, limitations, and an Explorer timestamp discrepancy.
+Both receipts show `FINALIZED`, consensus `Accepted`, and execution `SUCCESS`. See [`VERIFICATION.md`](VERIFICATION.md) for the extracted evidence, transaction details, and limitations.
 
 ## Limitations
 
